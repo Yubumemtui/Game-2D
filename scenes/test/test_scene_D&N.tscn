@@ -3,7 +3,7 @@
 [ext_resource type="TileSet" uid="uid://c7e04tc3xqr30" path="res://Tilesets/test/tile_set.tres" id="1_slkxa"]
 [ext_resource type="Texture2D" uid="uid://nt52femjbap" path="res://assets/Tiles/Water.png" id="2_lrsop"]
 [ext_resource type="PackedScene" uid="uid://2y3a4j1avwui" path="res://scenes/character/player/player.tscn" id="2_oxbi2"]
-[ext_resource type="Script" path="res://scenes/test/water_block.gd" id="2_ynx5t"]
+[ext_resource type="Script" uid="uid://2tsy6l162dmi" path="res://scenes/test/water_block.gd" id="2_ynx5t"]
 [ext_resource type="Texture2D" uid="uid://b0gvq83odajli" path="res://assets/Tiles/Hills.png" id="3_0vcrp"]
 [ext_resource type="PackedScene" uid="uid://c870hcvf60sng" path="res://scenes/objects/egg.tscn" id="3_alelr"]
 [ext_resource type="PackedScene" uid="uid://bjdrchxybing4" path="res://scenes/house/large_house.tscn" id="4_c2fki"]
@@ -377,7 +377,6 @@ position = Vector2(199, 76)
 position = Vector2(246, 59)
 
 [node name="GameScreen" parent="." unique_id=1086409598 instance=ExtResource("9_lrsop")]
-visible = false
 
 [node name="DayNightCycleComponent" parent="." unique_id=1189303145 instance=ExtResource("18_0vcrp")]
 

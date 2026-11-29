@@ -25,17 +25,11 @@ func on_time_tick_day(day: int) -> void:
 
 
 func growth_states(starting_day: int, current_day: int) -> void:
-	if current_growth_state == DataTypes.GrowthStates.Maturity:
+	if current_growth_state >= DataTypes.GrowthStates.Maturity:
 		return
 	
-	var num_states = 5
-	
-	var growth_days_passed = (current_day - starting_day) % num_states
-	var state_index = growth_days_passed % num_states + 1
-	
-	current_growth_state = state_index
-	
-	var name = DataTypes.GrowthStates.keys()[current_growth_state]
+	var days_passed := current_day - starting_day
+	current_growth_state = mini(days_passed, 3) + DataTypes.GrowthStates.Germination
 	
 	if current_growth_state == DataTypes.GrowthStates.Maturity:
 		crop_maturity.emit()
@@ -45,9 +39,7 @@ func harvest_state(starting_day: int, current_day: int) -> void:
 	if current_growth_state == DataTypes.GrowthStates.Harvesting:
 		return
 	
-	var days_passed = (current_day - starting_day) % days_until_harvest
-	
-	if days_passed == days_until_harvest - 1:
+	if current_growth_state == DataTypes.GrowthStates.Maturity and current_day - starting_day >= days_until_harvest:
 		current_growth_state = DataTypes.GrowthStates.Harvesting
 		crop_harvesting.emit()
 
