@@ -1,0 +1,8 @@
+[gd_resource type="FontVariation" format=3 uid="uid://b8up52imu7ng4"]
+
+[ext_resource type="FontFile" uid="uid://dpai6uegu2hvf" path="res://assets/UI/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="1_in7u0"]
+
+[resource]
+base_font = ExtResource("1_in7u0")
+spacing_glyph = -3
+spacing_top = 2

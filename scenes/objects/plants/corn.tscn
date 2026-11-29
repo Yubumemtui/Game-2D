@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://deimd78b88ubc"]
+
+[ext_resource type="Script" uid="uid://xwt3rrakjqyu" path="res://scenes/objects/plants/corn.gd" id="1_5ucl7"]
+[ext_resource type="Texture2D" uid="uid://62wvxvr2vbl3" path="res://assets/Objects/Basic Plants.png" id="1_hm4is"]
+[ext_resource type="PackedScene" uid="uid://i6dxnodm4d8h" path="res://scenes/components/hurt_component.tscn" id="2_aphyd"]
+[ext_resource type="PackedScene" uid="uid://cyl1ql8f1odfu" path="res://scenes/objects/plants/watering_particles.tscn" id="3_ofjf8"]
+[ext_resource type="PackedScene" uid="uid://bxpc830ettu48" path="res://scenes/objects/plants/flowering_particles.tscn" id="4_5ucl7"]
+[ext_resource type="PackedScene" uid="uid://cgmhgb3mqk8pn" path="res://scenes/objects/plants/growth_cycle_component.tscn" id="6_hgaca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ofjf8"]
+size = Vector2(13, 8)
+
+[node name="Corn" type="Node2D" unique_id=805892052]
+y_sort_enabled = true
+script = ExtResource("1_5ucl7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1766893284]
+position = Vector2(0, -4)
+texture = ExtResource("1_hm4is")
+hframes = 6
+vframes = 2
+frame = 1
+
+[node name="HurtComponent" parent="." unique_id=583516668 instance=ExtResource("2_aphyd")]
+visible = false
+position = Vector2(0, -4)
+tool = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtComponent" unique_id=869621503]
+position = Vector2(-0.5, 3)
+shape = SubResource("RectangleShape2D_ofjf8")
+
+[node name="WateringParticles" parent="." unique_id=520800880 instance=ExtResource("3_ofjf8")]
+
+[node name="FloweringParticles" parent="." unique_id=853314990 instance=ExtResource("4_5ucl7")]
+
+[node name="GrowthCycleComponent" parent="." unique_id=592687081 instance=ExtResource("6_hgaca")]

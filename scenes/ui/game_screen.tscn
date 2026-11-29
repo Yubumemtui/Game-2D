@@ -1,0 +1,348 @@
+[gd_scene format=3 uid="uid://vv6belu5n021"]
+
+[ext_resource type="Theme" uid="uid://mxyqj1v3r4n5" path="res://scenes/ui/game_ui_theme.tres" id="1_e2vrk"]
+[ext_resource type="Script" uid="uid://bhelcbyhrqtju" path="res://scenes/ui/day_and_night_panel.gd" id="2_ce4rh"]
+[ext_resource type="PackedScene" uid="uid://cs645luryptil" path="res://scenes/ui/tools_panel.tscn" id="2_gusqm"]
+[ext_resource type="Texture2D" uid="uid://dr7jmsgn6olu7" path="res://assets/UI/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="3_0kkfd"]
+[ext_resource type="FontVariation" uid="uid://b8up52imu7ng4" path="res://assets/UI/Sprout Lands - UI Pack - Basic pack/fonts/zx_variation.tres" id="4_nwa5a"]
+[ext_resource type="PackedScene" uid="uid://dcj8vprdrew5u" path="res://scenes/ui/inventory_panel.tscn" id="5_ooiym"]
+[ext_resource type="FontFile" uid="uid://dpai6uegu2hvf" path="res://assets/UI/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="5_r1vnj"]
+[ext_resource type="PackedScene" uid="uid://hctiu1tvh1gi" path="res://scenes/ui/day_and_night_panel.tscn" id="6_nwa5a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1vnj"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(201, 105, 30, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c0p0g"]
+texture = SubResource("AtlasTexture_r1vnj")
+texture_margin_left = 7.229081
+texture_margin_top = 6.877915
+texture_margin_right = 6.877915
+texture_margin_bottom = 6.9657063
+region_rect = Rect2(0, 0, 30, 30)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_68i34"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1hvfw"]
+atlas = SubResource("CompressedTexture2D_68i34")
+region = Rect2(59, 11, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3405b"]
+texture = SubResource("AtlasTexture_1hvfw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mtujg"]
+texture = SubResource("AtlasTexture_1hvfw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2isuy"]
+texture = SubResource("AtlasTexture_1hvfw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cqa1q"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(59, 155, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r32iy"]
+texture = SubResource("AtlasTexture_cqa1q")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ivv52"]
+texture = SubResource("AtlasTexture_1hvfw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3405b"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(504, 131, 35, 18)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kwis4"]
+texture = SubResource("AtlasTexture_3405b")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nktmq"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(107, 59, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dscta"]
+texture = SubResource("AtlasTexture_nktmq")
+texture_margin_left = 4.308964
+texture_margin_top = 4.308964
+texture_margin_right = 4.1085467
+texture_margin_bottom = 4.308964
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wwq64"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ywp2c"]
+atlas = SubResource("CompressedTexture2D_wwq64")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pwika"]
+texture = SubResource("AtlasTexture_ywp2c")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4gsc8"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4pji1"]
+texture = SubResource("AtlasTexture_4gsc8")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v3mdj"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2snbc"]
+atlas = SubResource("CompressedTexture2D_v3mdj")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cgp5a"]
+texture = SubResource("AtlasTexture_2snbc")
+texture_margin_left = 4.0
+texture_margin_top = 3.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7cbnk"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldh2m"]
+atlas = SubResource("CompressedTexture2D_7cbnk")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fnr6b"]
+texture = SubResource("AtlasTexture_ldh2m")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s51kr"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nnwr6"]
+atlas = SubResource("CompressedTexture2D_s51kr")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m5524"]
+texture = SubResource("AtlasTexture_nnwr6")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="Theme" id="Theme_ce4rh"]
+resource_local_to_scene = true
+DarkWoodPanel/base_type = &"PanelContainer"
+DarkWoodPanel/styles/panel = SubResource("StyleBoxTexture_c0p0g")
+DayAndNightButton/base_type = &"Button"
+DayAndNightButton/styles/disabled = SubResource("StyleBoxTexture_3405b")
+DayAndNightButton/styles/focus = SubResource("StyleBoxTexture_mtujg")
+DayAndNightButton/styles/hover = SubResource("StyleBoxTexture_2isuy")
+DayAndNightButton/styles/normal = SubResource("StyleBoxTexture_r32iy")
+DayAndNightButton/styles/pressed = SubResource("StyleBoxTexture_ivv52")
+DayAndNightCounterPanel/base_type = &"PanelContainer"
+DayAndNightCounterPanel/styles/panel = SubResource("StyleBoxTexture_kwis4")
+DayAndNightLabel/base_type = &"Label"
+DayAndNightLabel/font_sizes/font_size = 22
+DayAndNightLabel/fonts/font = ExtResource("5_r1vnj")
+InventoryItemPanel/base_type = &"PanelContainer"
+InventoryItemPanel/styles/panel = SubResource("StyleBoxTexture_dscta")
+InventoryLabel/base_type = &"Label"
+InventoryLabel/font_sizes/font_size = 8
+InventoryLabel/fonts/font = ExtResource("4_nwa5a")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+ToolButton/base_type = &"Button"
+ToolButton/styles/disabled = SubResource("StyleBoxTexture_pwika")
+ToolButton/styles/focus = SubResource("StyleBoxTexture_4pji1")
+ToolButton/styles/hover = SubResource("StyleBoxTexture_cgp5a")
+ToolButton/styles/normal = SubResource("StyleBoxTexture_fnr6b")
+ToolButton/styles/pressed = SubResource("StyleBoxTexture_m5524")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jpyye"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(201, 105, 30, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jpyye"]
+texture = SubResource("AtlasTexture_jpyye")
+texture_margin_left = 7.229081
+texture_margin_top = 6.877915
+texture_margin_right = 6.877915
+texture_margin_bottom = 6.9657063
+region_rect = Rect2(0, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtjyl"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(107, 59, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1hvfw"]
+texture = SubResource("AtlasTexture_mtjyl")
+texture_margin_left = 4.308964
+texture_margin_top = 4.308964
+texture_margin_right = 4.1085467
+texture_margin_bottom = 4.308964
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nhbk8"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68i34"]
+atlas = SubResource("CompressedTexture2D_nhbk8")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mtjyl"]
+texture = SubResource("AtlasTexture_68i34")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w57q2"]
+atlas = ExtResource("3_0kkfd")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cqa1q"]
+texture = SubResource("AtlasTexture_w57q2")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1hvfw"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r32iy"]
+atlas = SubResource("CompressedTexture2D_1hvfw")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w57q2"]
+texture = SubResource("AtlasTexture_r32iy")
+texture_margin_left = 4.0
+texture_margin_top = 3.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3405b"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwis4"]
+atlas = SubResource("CompressedTexture2D_3405b")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1fwkl"]
+texture = SubResource("AtlasTexture_kwis4")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mtujg"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-2cb823ee0d453a1386293a940a89cf5b.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2isuy"]
+atlas = SubResource("CompressedTexture2D_mtujg")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_owel7"]
+texture = SubResource("AtlasTexture_2isuy")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="Theme" id="Theme_r1vnj"]
+resource_local_to_scene = true
+default_font = ExtResource("4_nwa5a")
+DarkWoodPanel/base_type = &"PanelContainer"
+DarkWoodPanel/styles/panel = SubResource("StyleBoxTexture_jpyye")
+InventoryItemPanel/base_type = &"PanelContainer"
+InventoryItemPanel/styles/panel = SubResource("StyleBoxTexture_1hvfw")
+InventoryLabel/base_type = &"Label"
+InventoryLabel/font_sizes/font_size = 8
+InventoryLabel/fonts/font = ExtResource("4_nwa5a")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+ToolButton/base_type = &"Button"
+ToolButton/styles/disabled = SubResource("StyleBoxTexture_mtjyl")
+ToolButton/styles/focus = SubResource("StyleBoxTexture_cqa1q")
+ToolButton/styles/hover = SubResource("StyleBoxTexture_w57q2")
+ToolButton/styles/normal = SubResource("StyleBoxTexture_1fwkl")
+ToolButton/styles/pressed = SubResource("StyleBoxTexture_owel7")
+
+[sub_resource type="Theme" id="Theme_c0p0g"]
+resource_local_to_scene = true
+default_font = ExtResource("4_nwa5a")
+DarkWoodPanel/base_type = &"PanelContainer"
+DarkWoodPanel/styles/panel = SubResource("StyleBoxTexture_jpyye")
+InventoryItemPanel/base_type = &"PanelContainer"
+InventoryItemPanel/styles/panel = SubResource("StyleBoxTexture_1hvfw")
+InventoryLabel/base_type = &"Label"
+InventoryLabel/font_sizes/font_size = 8
+InventoryLabel/fonts/font = ExtResource("4_nwa5a")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+ToolButton/base_type = &"Button"
+ToolButton/styles/disabled = SubResource("StyleBoxTexture_mtjyl")
+ToolButton/styles/focus = SubResource("StyleBoxTexture_cqa1q")
+ToolButton/styles/hover = SubResource("StyleBoxTexture_w57q2")
+ToolButton/styles/normal = SubResource("StyleBoxTexture_1fwkl")
+ToolButton/styles/pressed = SubResource("StyleBoxTexture_owel7")
+
+[node name="GameScreen" type="CanvasLayer" unique_id=1086409598]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2006817301]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_e2vrk")
+script = ExtResource("2_ce4rh")
+
+[node name="DayAndNightPanel" parent="MarginContainer" unique_id=16753218 instance=ExtResource("6_nwa5a")]
+layout_mode = 2
+size_flags_horizontal = 8
+theme = SubResource("Theme_ce4rh")
+
+[node name="ToolsPanel" parent="MarginContainer" unique_id=233312203 instance=ExtResource("2_gusqm")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme = SubResource("Theme_r1vnj")
+
+[node name="InventoryPanel" parent="MarginContainer" unique_id=862146665 instance=ExtResource("5_ooiym")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme = SubResource("Theme_c0p0g")
