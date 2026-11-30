@@ -321,6 +321,7 @@ ToolButton/styles/pressed = SubResource("StyleBoxTexture_owel7")
 [node name="GameScreen" type="CanvasLayer" unique_id=1086409598]
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=2006817301]
+mouse_filter = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

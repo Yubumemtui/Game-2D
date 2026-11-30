@@ -399,9 +399,9 @@ radius = 5.0
 height = 10.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_jpyye"]
-radius = 2.0
+radius = 5.0
 
-[node name="Player" type="CharacterBody2D" unique_id=576940314]
+[node name="Player" type="CharacterBody2D" unique_id=576940314 groups=["player"]]
 y_sort_enabled = true
 collision_layer = 2
 script = ExtResource("1_puv7k")
