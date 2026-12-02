@@ -66,7 +66,7 @@ func update_cursor() -> void:
 
 
 func is_field_tool(tool: DataTypes.Tools) -> bool:
-	return tool == DataTypes.Tools.TillGround or tool == DataTypes.Tools.PlantCorn or tool == DataTypes.Tools.PlantTomato
+	return tool == DataTypes.Tools.TillGround or tool == DataTypes.Tools.PlantCorn or tool == DataTypes.Tools.PlantTomato or tool == DataTypes.Tools.AxeWood or tool == DataTypes.Tools.WaterCrops
 
 
 func facing_direction() -> Vector2i:
@@ -101,6 +101,8 @@ func cell_matches(tool: DataTypes.Tools, cell: Vector2i) -> bool:
 			return grass_tilemap_layer.get_cell_source_id(cell) != -1
 		DataTypes.Tools.PlantCorn, DataTypes.Tools.PlantTomato:
 			return tilled_soil_tilemap_layer.get_cell_source_id(cell) != -1
+		DataTypes.Tools.AxeWood, DataTypes.Tools.WaterCrops:
+			return true
 	return false
 
 

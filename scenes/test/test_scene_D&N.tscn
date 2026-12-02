@@ -373,64 +373,61 @@ tile_set = ExtResource("1_slkxa")
 tile_set = ExtResource("1_slkxa")
 
 [node name="Player" parent="." unique_id=576940314 instance=ExtResource("2_oxbi2")]
-position = Vector2(136, 138)
+position = Vector2(136, 140)
 
 [node name="Egg" parent="." unique_id=1678115051 instance=ExtResource("3_alelr")]
-position = Vector2(110, 68)
+position = Vector2(104, 76)
 
 [node name="Log" parent="." unique_id=489591902 instance=ExtResource("4_r7ilk")]
-position = Vector2(181, 47)
-
-[node name="Stone" parent="." unique_id=2043373268 instance=ExtResource("5_6j5pj")]
-position = Vector2(145, 70)
+position = Vector2(184, 44)
 
 [node name="Milk" parent="." unique_id=103145442 instance=ExtResource("6_64uy0")]
-position = Vector2(76, 131)
+position = Vector2(72, 124)
 
 [node name="CornHarvest" parent="." unique_id=1513335835 instance=ExtResource("7_tocgu")]
-position = Vector2(174, 110)
+position = Vector2(168, 108)
 
 [node name="TomatoHarvest" parent="." unique_id=643312634 instance=ExtResource("8_kxcqo")]
-position = Vector2(146, 121)
+position = Vector2(152, 124)
 
 [node name="Log2" parent="." unique_id=1740592156 instance=ExtResource("4_r7ilk")]
-position = Vector2(199, 76)
+position = Vector2(200, 76)
 
 [node name="Log3" parent="." unique_id=123036459 instance=ExtResource("4_r7ilk")]
-position = Vector2(246, 59)
+position = Vector2(248, 60)
 
 [node name="GameScreen" parent="." unique_id=1086409598 instance=ExtResource("9_lrsop")]
 
 [node name="DayNightCycleComponent" parent="." unique_id=1189303145 instance=ExtResource("18_0vcrp")]
 
 [node name="Corn" parent="." unique_id=805892052 instance=ExtResource("19_c2fki")]
-position = Vector2(140, 171)
+position = Vector2(136, 172)
 
 [node name="Corn2" parent="." unique_id=1041696248 instance=ExtResource("19_c2fki")]
-position = Vector2(145, 208)
+position = Vector2(152, 204)
 
 [node name="Chicken" parent="." unique_id=1055550686 instance=ExtResource("22_t4vxp")]
-position = Vector2(128, 239)
+position = Vector2(136, 236)
 
 [node name="Chicken2" parent="." unique_id=1897766148 instance=ExtResource("22_t4vxp")]
-position = Vector2(130, 261)
+position = Vector2(136, 268)
 
 [node name="Rock" parent="." unique_id=2050752337 instance=ExtResource("23_aw7wi")]
 material = SubResource("ShaderMaterial_yl5pl")
-position = Vector2(447, 159)
+position = Vector2(440, 156)
 
 [node name="Stone2" parent="." unique_id=1937115929 instance=ExtResource("5_6j5pj")]
-position = Vector2(511, 240)
+position = Vector2(504, 236)
 
 [node name="AppleTree" parent="." unique_id=1803728188 instance=ExtResource("7_t4vxp")]
-position = Vector2(403, 192)
+position = Vector2(408, 188)
 
 [node name="BigTree" parent="." unique_id=1457058677 instance=ExtResource("6_ynx5t")]
 material = SubResource("ShaderMaterial_j8b5h")
-position = Vector2(453, 233)
+position = Vector2(456, 236)
 
 [node name="SmallTree" parent="." unique_id=1716494756 instance=ExtResource("5_o3413")]
-position = Vector2(513, 182)
+position = Vector2(520, 188)
 
 [node name="CropField" type="Node2D" parent="." unique_id=185929639]
 

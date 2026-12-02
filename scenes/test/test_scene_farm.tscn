@@ -738,34 +738,34 @@ tile_set = SubResource("TileSet_ki2vf")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=576940314 instance=ExtResource("2_oxbi2")]
 y_sort_enabled = true
-position = Vector2(40, 80)
+position = Vector2(40, 76)
 collision_layer = 2
 
 [node name="Egg" type="Sprite2D" parent="." unique_id=1678115051 instance=ExtResource("3_alelr")]
 y_sort_enabled = true
-position = Vector2(110, 68)
+position = Vector2(104, 76)
 texture = ExtResource("14_sup42")
 
 [node name="Log" type="Sprite2D" parent="." unique_id=489591902 instance=ExtResource("4_r7ilk")]
 y_sort_enabled = true
-position = Vector2(181, 47)
+position = Vector2(184, 44)
 texture = SubResource("AtlasTexture_ypkdu")
 
 [node name="Stone" type="Sprite2D" parent="." unique_id=2043373268 instance=ExtResource("5_6j5pj")]
 y_sort_enabled = true
-position = Vector2(145, 70)
+position = Vector2(152, 76)
 texture = SubResource("AtlasTexture_stone")
 
 [node name="Milk" type="Sprite2D" parent="." unique_id=103145442 instance=ExtResource("6_64uy0")]
 y_sort_enabled = true
-position = Vector2(76, 131)
+position = Vector2(72, 124)
 texture = ExtResource("20_n86hq")
 hframes = 4
 frame = 2
 
 [node name="CornHarvest" type="Sprite2D" parent="." unique_id=1513335835 instance=ExtResource("7_tocgu")]
 y_sort_enabled = true
-position = Vector2(174, 110)
+position = Vector2(168, 108)
 texture = ExtResource("22_clqip")
 hframes = 6
 vframes = 2
@@ -773,7 +773,7 @@ frame = 5
 
 [node name="TomatoHarvest" type="Sprite2D" parent="." unique_id=643312634 instance=ExtResource("8_kxcqo")]
 y_sort_enabled = true
-position = Vector2(146, 121)
+position = Vector2(152, 124)
 texture = ExtResource("22_clqip")
 hframes = 6
 vframes = 2
@@ -781,12 +781,12 @@ frame = 11
 
 [node name="Log2" type="Sprite2D" parent="." unique_id=1740592156 instance=ExtResource("4_r7ilk")]
 y_sort_enabled = true
-position = Vector2(199, 76)
+position = Vector2(200, 76)
 texture = SubResource("AtlasTexture_ypkdu")
 
 [node name="Log3" type="Sprite2D" parent="." unique_id=123036459 instance=ExtResource("4_r7ilk")]
 y_sort_enabled = true
-position = Vector2(246, 59)
+position = Vector2(248, 60)
 texture = SubResource("AtlasTexture_ypkdu")
 
 [node name="GameScreen" type="CanvasLayer" parent="." unique_id=1086409598 instance=ExtResource("9_lrsop")]
@@ -795,22 +795,22 @@ texture = SubResource("AtlasTexture_ypkdu")
 
 [node name="Corn" type="Node2D" parent="." unique_id=805892052 instance=ExtResource("19_c2fki")]
 y_sort_enabled = true
-position = Vector2(140, 171)
+position = Vector2(136, 172)
 script = ExtResource("27_eiay2")
 
 [node name="Corn2" type="Node2D" parent="." unique_id=1041696248 instance=ExtResource("19_c2fki")]
 y_sort_enabled = true
-position = Vector2(145, 208)
+position = Vector2(152, 204)
 script = ExtResource("27_eiay2")
 
 [node name="Tomato" type="Node2D" parent="." unique_id=2049732030 instance=ExtResource("20_o3413")]
 y_sort_enabled = true
-position = Vector2(93, 248)
+position = Vector2(88, 252)
 script = ExtResource("29_mt1y0")
 
 [node name="Tomato2" type="Node2D" parent="." unique_id=1631856651 instance=ExtResource("20_o3413")]
 y_sort_enabled = true
-position = Vector2(92, 274)
+position = Vector2(88, 268)
 script = ExtResource("29_mt1y0")
 
 [node name="Corn0" type="Node2D" parent="." unique_id=1851866271 instance=ExtResource("19_c2fki")]
